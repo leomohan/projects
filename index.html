@@ -59,11 +59,10 @@
       gap: 0.5rem;
     }
     .brand {
-      font-family: var(--font-head);
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: var(--mane);
+      display: inline-flex;
+      align-items: center;
     }
+    .brand img { display: block; width: 68px; height: 68px; object-fit: contain; }
     .brand:hover { color: var(--amber); text-decoration: none; }
     .back-link { font-weight: 600; font-size: 0.95rem; }
 
@@ -169,7 +168,9 @@
 
 <header class="site-header">
   <div class="bar">
-    <a class="brand" href="https://labs.leomohan.net/index.html">LeoMohan&nbsp;Labs</a>
+    <a class="brand" href="https://labs.leomohan.net/index.html">
+      <img src="assets/leomohan-labs-logo.png" alt="LeoMohan Labs">
+    </a>
     <a class="back-link" href="https://www.leomohan.net">&larr; leomohan.net</a>
   </div>
 </header>
