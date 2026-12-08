@@ -20,6 +20,7 @@ Visit: https://leomohan.github.io/projects/
 - **Prompt2Diagram** - Convert prompts to diagrams
 - **mTrace** - Activity tracing tool
 - **Network Psychology** - Psychology assessment tools
+- **Tamarind Seed Hunt** - A two-player browser-based hide-and-seek game
 
 ## Technologies Used
 
